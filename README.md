@@ -54,11 +54,6 @@ I build full-stack web apps, explore how AI understands text, and write C++ for 
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kunalrathi17&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=c9d1d6" height="175" alt="Kunal Rathi's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunalrathi17&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d6" height="175" alt="Most Used Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=kunalrathi17&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" />
 </p>
 
@@ -84,23 +79,12 @@ I build full-stack web apps, explore how AI understands text, and write C++ for 
 
 ## Featured Projects
 
-<p align="center">
-  <a href="https://github.com/kunalrathi17/Campus-Voice">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalrathi17&repo=Campus-Voice&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=8b949e" alt="Campus-Voice" />
-  </a>
-  <a href="https://github.com/kunalrathi17/pulsegrid">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalrathi17&repo=pulsegrid&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=8b949e" alt="pulsegrid" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kunalrathi17/Kunal_Rathi_Portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalrathi17&repo=Kunal_Rathi_Portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=8b949e" alt="Kunal_Rathi_Portfolio" />
-  </a>
-  <a href="https://github.com/kunalrathi17/LinkVault">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalrathi17&repo=LinkVault&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=8b949e" alt="LinkVault" />
-  </a>
-</p>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**Campus-Voice**](https://github.com/kunalrathi17/Campus-Voice) | Enterprise-grade grievance intelligence platform for universities using Gemini AI vector embeddings and Supabase to detect, group, and route semantic duplicate complaints. | `TypeScript` |
+| [**pulsegrid**](https://github.com/kunalrathi17/pulsegrid) | AI-powered grievance redressal & issue-intelligence platform with closed-loop citizen verification, smart duplicate clustering, and automated departmental triage. | `TypeScript` |
+| [**Kunal_Rathi_Portfolio**](https://github.com/kunalrathi17/Kunal_Rathi_Portfolio) | Formula 1-inspired developer portfolio featuring cinematic animations, interactive race telemetry, a playable Silverstone circuit, and a project simulator. | `TypeScript` |
+| [**LinkVault**](https://github.com/kunalrathi17/LinkVault) | A clean web page to organize and manage all your links in one place. | `HTML` |
 
 ---
 
