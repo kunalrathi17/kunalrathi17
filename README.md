@@ -7,67 +7,126 @@
   --><a href="mailto:kunalrathi0143@gmail.com"><img src="assets/email.svg" width="25%" alt="Email Kunal"></a>
 </p>
 
-I’m **Kunal**, a computer science student at **IIIT Nagpur**. I build web apps with **TypeScript, React and Supabase**. I also put ten playable circuits in my portfolio because scrolling felt too slow.
+## Hey, I’m Kunal.
 
-## The garage
+I study **Computer Science at IIIT Nagpur, India**. I’m interested in how fast software *feels*. Ever tapped a button twice because you weren’t sure the first tap worked? That’s the kind of thing I like fixing.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://pulsegrid-umber.vercel.app/"><img src="assets/pulsegrid.svg" width="100%" alt="PulseGrid"></a>
-      <p>Residents can reopen a ticket if the repair didn’t happen. <strong>1st at IIIT Nagpur Demo Days.</strong></p>
-      <a href="https://pulsegrid-umber.vercel.app/"><strong>Live</strong></a> · <a href="https://github.com/kunalrathi17/pulsegrid">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://campus-voice-phi.vercel.app/"><img src="assets/campusvoice.svg" width="100%" alt="CampusVoice"></a>
-      <p>Gemini and pgvector group “Wi-Fi is down” and “Can’t get online” into one campus ticket.</p>
-      <a href="https://campus-voice-phi.vercel.app/"><strong>Live</strong></a> · <a href="https://github.com/kunalrathi17/Campus-Voice">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kunalrathi17/LinkVault"><img src="assets/linkvault.svg" width="100%" alt="LinkVault"></a>
-      <p>One HTML file for all your bookmarks. Search by tag, keep links local and export to JSON.</p>
-      <a href="https://github.com/kunalrathi17/LinkVault/blob/main/LinkVault.html"><strong>File</strong></a> · <a href="https://github.com/kunalrathi17/LinkVault">Repo</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kunalrathiportfolio.vercel.app/"><img src="assets/paddock.svg" width="100%" alt="KR17 • Racing portfolio"></a>
-      <p>Race in my portfolio. Find <strong>Play</strong>, pick Suzuka and hold <kbd>W</kbd> to start a timed lap.</p>
-      <a href="https://kunalrathiportfolio.vercel.app/"><strong>Drive</strong></a> · <a href="https://github.com/kunalrathi17/Kunal_Rathi_Portfolio">Code</a>
-    </td>
-  </tr>
-</table>
+I build full-stack web apps, explore how AI understands text, and write C++ for [CodeChef](https://www.codechef.com/users/lostpointer04) contests.
 
-I also built responsive layouts and transitions with the [**E-Summit IIIT Nagpur**](https://esummit.iiitn.in/team) Web & App team.
+---
 
-<details>
-<summary><strong>Under the hood · How does the car steer itself around Suzuka?</strong></summary>
+## Tech Stack
 
-![The Suzuka track and a diagram of two points that determine the car’s heading](assets/suzuka.svg)
+### Languages
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+</p>
 
-The circuit is an SVG path. I sample two points on it, one under the car and one four units ahead. The car points along the line between them.
+### Frontend
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
-```ts
-const len = path.getTotalLength()
-const wrapped = ((distance % len) + len) % len
-const pt = path.getPointAtLength(wrapped)
-const ahead = path.getPointAtLength((wrapped + 4) % len)
-const angle = Math.atan2(ahead.y - pt.y, ahead.x - pt.x)
-```
+### Backend & AI
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+</p>
 
-The `% len` wraps the look-ahead point back to the start, so the car keeps steering through the finish line.
+### Databases & BaaS
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+</p>
 
-[See the steering code](https://github.com/kunalrathi17/Kunal_Rathi_Portfolio/blob/c1bc9d5a51e428c2487a7cb4e04da5fb840bbf45/src/components/Chapter05TrackTelemetry.tsx#L101-L111) · [Explore all ten tracks](https://github.com/kunalrathi17/Kunal_Rathi_Portfolio/blob/main/src/data/tracksData.ts)
+### DevOps, Cloud & Tools
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
 
-</details>
+---
 
-## Play the README
-
-![Last Lap • A two-choice racing game played entirely on GitHub](assets/last-lap.svg)
-
-**You’re in third. Can you win in two moves?** The leaders are side by side. You have four seconds of boost, a short straight before the hairpin and a long run to the flag.
+## GitHub Stats
 
 <p align="center">
-  <a href="lap/attack.md"><img src="assets/boost.svg" width="49%" alt="Boost now to grab second place"></a>
-  <a href="lap/save.md"><img src="assets/hold.svg" width="49%" alt="Save boost for the final straight"></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=kunalrathi17&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=c9d1d6" height="175" alt="Kunal Rathi's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunalrathi17&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d6" height="175" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kunalrathi17&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kunalrathi17&theme=tokyonight" height="165" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kunalrathi17&theme=tokyonight" height="165" alt="Top Languages by Repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kunalrathi17&theme=tokyonight" height="165" alt="Top Languages by Commit" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kunalrathi17&theme=tokyonight" height="175" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kunalrathi17&theme=tokyonight&utcOffset=5.5" height="175" alt="Commits (UTC +5.50)" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 680px)" srcset="assets/telemetry-mobile.svg">
+    <img src="assets/telemetry.svg" width="784" alt="GitHub activity — daily contributions, streaks and language usage by bytes across my public repositories, excluding forks and this profile.">
+  </picture>
+</p>
+
+---
+
+## Featured Projects
+
+<p align="center">
+  <a href="https://github.com/kunalrathi17/Campus-Voice">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalrathi17&repo=Campus-Voice&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=8b949e" alt="Campus-Voice" />
+  </a>
+  <a href="https://github.com/kunalrathi17/pulsegrid">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalrathi17&repo=pulsegrid&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=8b949e" alt="pulsegrid" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kunalrathi17/Kunal_Rathi_Portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalrathi17&repo=Kunal_Rathi_Portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=8b949e" alt="Kunal_Rathi_Portfolio" />
+  </a>
+  <a href="https://github.com/kunalrathi17/LinkVault">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalrathi17&repo=LinkVault&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a78bfa&text_color=8b949e" alt="LinkVault" />
+  </a>
+</p>
+
+---
+
+## Quote of the Day
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Quote of the Day" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kunalrathi0143/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://kunalrathiportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.codechef.com/users/lostpointer04"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://github.com/kunalrathi17"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:kunalrathi0143@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <strong>Off the clock</strong> &nbsp; / &nbsp; Formula 1 &nbsp; · &nbsp; Cricket &nbsp; · &nbsp; Music
 </p>
