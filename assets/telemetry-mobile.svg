@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="390" height="575" viewBox="0 0 390 575" role="img" aria-labelledby="title desc">
-<!-- Updated 2026-12-31T01:54:24.381Z -->
+<!-- Updated 2026-12-31T17:07:27.861Z -->
 <title id="title">GitHub activity · Kunal Rathi</title>
-<desc id="desc">123 contributions in the past year, 21 active days, 6 day streak, longest streak 6 days. 9 public repositories and 4 stars. Language shares exclude forks and this profile.</desc>
+<desc id="desc">128 contributions in the past year, 21 active days, 6 day streak, longest streak 6 days. 9 public repositories and 4 stars. Language shares exclude forks and this profile.</desc>
 <style>
   text { fill:#fff1da; font: 600 14px Arial,Helvetica,sans-serif }
   .label,.accent,.muted,.metric,.percent { font: bold 12px 'Courier New',monospace; letter-spacing:.25px }
@@ -22,11 +22,11 @@
 </svg>
 
 <path stroke="#373636" d="M17 49.5h356"/>
-<text x="17" y="139" class="total" text-anchor="start">123</text>
+<text x="17" y="139" class="total" text-anchor="start">128</text>
 <text x="20" y="163" class="label" text-anchor="start">CONTRIBUTIONS</text>
 <text x="20" y="183" class="accent" text-anchor="start">PAST YEAR</text>
-<text x="373" y="92" class="muted" text-anchor="end">UPDATED</text><text x="373" y="115" class="label" text-anchor="end">31 DEC 2026</text><text x="373" y="136" class="label" text-anchor="end">01:54 UTC</text>
-<text x="18" y="213" class="label" text-anchor="start">DAILY CONTRIBUTIONS</text><text x="372" y="213" class="accent" text-anchor="end">81 IN 28 DAYS</text><path stroke="#373636" d="M18 231h354"/><path stroke="#373636" d="M18 266h354"/><path stroke="#373636" d="M18 301h354"/>
+<text x="373" y="92" class="muted" text-anchor="end">UPDATED</text><text x="373" y="115" class="label" text-anchor="end">31 DEC 2026</text><text x="373" y="136" class="label" text-anchor="end">17:07 UTC</text>
+<text x="18" y="213" class="label" text-anchor="start">DAILY CONTRIBUTIONS</text><text x="372" y="213" class="accent" text-anchor="end">86 IN 28 DAYS</text><path stroke="#373636" d="M18 231h354"/><path stroke="#373636" d="M18 266h354"/><path stroke="#373636" d="M18 301h354"/>
 <rect x="19.0" y="298.0" width="9.6" height="3.0" fill="#535256"><title>2026-12-04 · 0</title></rect>
 <rect x="31.6" y="298.0" width="9.6" height="3.0" fill="#535256"><title>2026-12-05 · 0</title></rect>
 <rect x="44.3" y="289.9" width="9.6" height="11.1" fill="#ff493a"><title>2026-12-06 · 3</title></rect>
@@ -40,10 +40,10 @@
 <rect x="145.4" y="298.0" width="9.6" height="3.0" fill="#535256"><title>2026-12-14 · 0</title></rect>
 <rect x="158.1" y="298.0" width="9.6" height="3.0" fill="#535256"><title>2026-12-15 · 0</title></rect>
 <rect x="170.7" y="298.0" width="9.6" height="3.0" fill="#535256"><title>2026-12-16 · 0</title></rect>
-<rect x="183.4" y="282.6" width="9.6" height="18.4" fill="#ff493a"><title>2026-12-17 · 5</title></rect>
+<rect x="183.4" y="289.9" width="9.6" height="11.1" fill="#ff493a"><title>2026-12-17 · 3</title></rect>
 <rect x="196.0" y="267.8" width="9.6" height="33.2" fill="#ff493a"><title>2026-12-18 · 9</title></rect>
 <rect x="208.6" y="282.6" width="9.6" height="18.4" fill="#ff493a"><title>2026-12-19 · 5</title></rect>
-<rect x="221.3" y="286.3" width="9.6" height="14.7" fill="#ff493a"><title>2026-12-20 · 4</title></rect>
+<rect x="221.3" y="289.9" width="9.6" height="11.1" fill="#ff493a"><title>2026-12-20 · 3</title></rect>
 <rect x="233.9" y="298.0" width="9.6" height="3.0" fill="#535256"><title>2026-12-21 · 0</title></rect>
 <rect x="246.6" y="298.0" width="9.6" height="3.0" fill="#535256"><title>2026-12-22 · 0</title></rect>
 <rect x="259.2" y="286.3" width="9.6" height="14.7" fill="#ff493a"><title>2026-12-23 · 4</title></rect>
@@ -54,7 +54,7 @@
 <rect x="322.4" y="297.3" width="9.6" height="3.7" fill="#ff493a"><title>2026-12-28 · 1</title></rect>
 <rect x="335.1" y="293.6" width="9.6" height="7.4" fill="#ff493a"><title>2026-12-29 · 2</title></rect>
 <rect x="347.7" y="289.9" width="9.6" height="11.1" fill="#ff493a"><title>2026-12-30 · 3</title></rect>
-<rect x="360.4" y="289.9" width="9.6" height="11.1" fill="#ff493a"><title>2026-12-31 · 3</title></rect>
+<rect x="360.4" y="260.5" width="9.6" height="40.5" fill="#ff493a"><title>2026-12-31 · 11</title></rect>
 <text x="18" y="320" class="label" text-anchor="start">04 DEC</text><text x="372" y="320" class="label" text-anchor="end">31 DEC</text>
 <path stroke="#373636" d="M17 344h356"/>
 <text x="51.8" y="381" class="number" text-anchor="middle">21</text><text x="51.8" y="400" class="metric" text-anchor="middle">ACTIVE DAYS</text>
@@ -64,9 +64,9 @@
 <path stroke="#373636" d="M302.4 360v43"/><text x="338.2" y="381" class="number" text-anchor="middle">4</text><text x="338.2" y="400" class="metric" text-anchor="middle">STARS</text>
 <path stroke="#373636" d="M17 417h356"/>
 <text x="18" y="447" class="label" text-anchor="start">LANGUAGES</text><text x="372" y="447" class="muted" text-anchor="end">BYTES  /  NON-FORK CODE</text>
-<rect x="18.00" y="460" width="314.41" height="9" fill="#ff4738"/><path fill="#ff4738" d="M21 488h7l-3 11h-7z"/><text x="35" y="499" class="language" text-anchor="start">TypeScript</text><text x="185" y="499" class="percent" text-anchor="end">88.82%</text>
-<rect x="332.41" y="460" width="30.73" height="9" fill="#ffad57"/><path fill="#ffad57" d="M207 488h7l-3 11h-7z"/><text x="221" y="499" class="language" text-anchor="start">HTML</text><text x="371" y="499" class="percent" text-anchor="end">8.68%</text>
-<rect x="363.14" y="460" width="4.44" height="9" fill="#fff1da"/><path fill="#fff1da" d="M21 513h7l-3 11h-7z"/><text x="35" y="524" class="language" text-anchor="start">CSS</text><text x="185" y="524" class="percent" text-anchor="end">1.25%</text>
-<rect x="367.58" y="460" width="3.39" height="9" fill="#9fb7c4"/><path fill="#9fb7c4" d="M207 513h7l-3 11h-7z"/><text x="221" y="524" class="language" text-anchor="start">JavaScript</text><text x="371" y="524" class="percent" text-anchor="end">0.96%</text>
-<rect x="370.97" y="460" width="1.03" height="9" fill="#7cd7bf"/><path fill="#7cd7bf" d="M21 538h7l-3 11h-7z"/><text x="35" y="549" class="language" text-anchor="start">Java</text><text x="185" y="549" class="percent" text-anchor="end">0.29%</text>
+<rect x="18.00" y="460" width="299.86" height="9" fill="#ff4738"/><path fill="#ff4738" d="M21 488h7l-3 11h-7z"/><text x="35" y="499" class="language" text-anchor="start">TypeScript</text><text x="185" y="499" class="percent" text-anchor="end">84.71%</text>
+<rect x="317.86" y="460" width="42.47" height="9" fill="#ffad57"/><path fill="#ffad57" d="M207 488h7l-3 11h-7z"/><text x="221" y="499" class="language" text-anchor="start">HTML</text><text x="371" y="499" class="percent" text-anchor="end">12.00%</text>
+<rect x="360.33" y="460" width="5.50" height="9" fill="#fff1da"/><path fill="#fff1da" d="M21 513h7l-3 11h-7z"/><text x="35" y="524" class="language" text-anchor="start">CSS</text><text x="185" y="524" class="percent" text-anchor="end">1.55%</text>
+<rect x="365.83" y="460" width="4.73" height="9" fill="#9fb7c4"/><path fill="#9fb7c4" d="M207 513h7l-3 11h-7z"/><text x="221" y="524" class="language" text-anchor="start">JavaScript</text><text x="371" y="524" class="percent" text-anchor="end">1.34%</text>
+<rect x="370.57" y="460" width="1.43" height="9" fill="#7cd7bf"/><path fill="#7cd7bf" d="M21 538h7l-3 11h-7z"/><text x="35" y="549" class="language" text-anchor="start">Java</text><text x="185" y="549" class="percent" text-anchor="end">0.41%</text>
 </svg>
